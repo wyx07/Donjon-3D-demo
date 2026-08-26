@@ -1,0 +1,12 @@
+# Godot editor cache
+.godot/
+
+# build artifacts
+.sconsign.dblite
+*.obj
+*.exp
+__pycache__/
+*.pyc
+
+# the release dll is not built by default (only template_debug is committed)
+demo/bin/*.lib
